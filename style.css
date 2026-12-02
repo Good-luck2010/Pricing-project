@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f8f9ff;
+    padding-top: 2rem;
+}
+
+
+.price{
+    display: flex;
+    justify-self: center;
+    font-size: 13px;
+    font-weight: bold;
+    color: purple;
+    margin-bottom: 15px;
+}
+
+.long-text{
+    margin: 20px 35px;
+    color: black;
+    display: flex;
+    justify-self: center;
+    font-size: 12px;
+    margin-top: 0.5rem;
+}
+
+.container{
+    margin: 35px 50px;
+    display: grid;
+    /* justify-content: center; */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.pricing-cont{
+    background: white;
+    padding: 30px 20px;
+    border: 1px solid white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.pricing-cont:hover{
+    border-color: #5607bd;
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(135, 53, 245, 0.15);
+}
+
+.pricing-cont p{
+    font-size: 12px;
+    padding-bottom: 1rem;
+   
+}
+
+.pricing-cont h2{
+    margin-bottom: 1rem;
+}
+
+
+.pricing-cont h3{
+    padding-bottom: 0.5rem;
+}
+
+.price-content{
+    margin-bottom: 1rem;
+}
+
+.p-strategy{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.link-btn{
+    margin-top: 1rem;
+    color: black;
+    background-color: white;
+    border: 1px solid #5607bd;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px 100px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+
+
+.link-btn:hover{
+    background-color: #5607bd;
+    color: white;
+}
+
+/* Mobile Responsiveness */
+
+
+
+@media (max-width: 900px) {
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+
+    p span {
+        display: none;
+    }
+
+    .link-btn{
+        padding: 10px 90px;
+    }
+    
+}
+
+@media (max-width: 600px) {
+    .container{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+
+    p span {
+        display: none;
+    }
+
+    .link-btn{
+        padding: 10px 80px;
+    }
+    
+}
